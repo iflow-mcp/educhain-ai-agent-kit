@@ -1,7 +1,10 @@
 {
-  "name": "subgraphmcp",
+  "name": "@iflow-mcp/educhain-ai-agent-kit",
   "version": "1.0.0",
   "main": "build/index.js",
+  "bin": {
+    "educhain-ai-agent-kit": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "start": "node build/index.js",
